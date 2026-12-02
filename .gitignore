@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+knowledge_base.json
+.venv/
+.DS_Store
